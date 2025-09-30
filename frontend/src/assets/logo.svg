@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="60" viewBox="0 0 220 60">
+  <!-- Ícone (chave estilizada dentro de círculo) -->
+  <g transform="translate(10,15)">
+    <circle cx="15" cy="15" r="12" fill="#4B0082"/>
+    <rect x="23" y="13" width="20" height="4" rx="2" fill="#4B0082"/>
+    <rect x="37" y="17" width="4" height="10" rx="2" fill="#4B0082"/>
+  </g>
+
+  <!-- Texto da marca -->
+  <text x="60" y="32" font-family="serif" font-size="24" font-weight="bold" fill="#111">
+    Corrêa
+  </text>
+  <text x="60" y="52" font-family="serif" font-size="16" fill="#4B0082" letter-spacing="3">
+    RESERVE
+  </text>
+</svg>

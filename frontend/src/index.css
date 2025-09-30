@@ -1,1 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
+
+@theme {
+    --font-primary: "Urbanist", sans-serif;
+    --font-style: "Lavishly Yours";
+    --color-primary-50: #f5f2f9;
+    --color-primary-100: #e9dff2;
+    --color-primary-200: #d1bfe5;
+    --color-primary-300: #b28fd2;
+    --color-primary-400: #8e57b9;
+    --color-primary-500: #4B0082;
+    /* base */
+    --color-primary-600: #3f006d;
+    --color-primary-700: #320058;
+    --color-primary-800: #240042;
+    --color-primary-900: #16002b;
+}

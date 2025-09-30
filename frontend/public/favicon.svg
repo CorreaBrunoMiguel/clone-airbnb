@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Fundo -->
+  <circle cx="32" cy="32" r="32" fill="#4B0082"/>
+  <!-- Monograma CR -->
+  <text x="32" y="40" font-family="serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">
+    CR
+  </text>
+</svg>
